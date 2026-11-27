@@ -5,7 +5,7 @@ A responsive personal portfolio built with Next.js, React, TypeScript, Tailwind 
 > Project showcase cards intentionally display “Coming Soon” until real projects are selected. No demo projects or results are invented.
 
 ## Contents
-
+-[Live Demo](#live-demo)
 - [Features](#features)
 - [Technology](#technology)
 - [Getting started](#getting-started)
@@ -16,8 +16,10 @@ A responsive personal portfolio built with Next.js, React, TypeScript, Tailwind 
 - [Deployment](#deployment)
 - [License](#license)
 
-## Features
+## 🌐 Live Demo
+🚀 **[View Live Portfolio](https://my-portfolio-three-lemon-10.vercel.app/)**
 
+## Features
 - Single-page portfolio with Hero, About, Skills, Projects, Experience, Education, and Contact sections.
 - A dedicated Learning Journey card in About, showing the 2025 start and the stated progression from HTML, CSS, and JavaScript to React, Tailwind CSS, TypeScript, and Next.js.
 - Responsive layouts for narrow phones, mobile, tablet, and desktop screens.
