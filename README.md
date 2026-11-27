@@ -5,7 +5,7 @@ A responsive personal portfolio built with Next.js, React, TypeScript, Tailwind 
 > Project showcase cards intentionally display “Coming Soon” until real projects are selected. No demo projects or results are invented.
 
 ## Contents
--[Live Demo](#live-demo)
+- [Live Demo](#live-demo)
 - [Features](#features)
 - [Technology](#technology)
 - [Getting started](#getting-started)
