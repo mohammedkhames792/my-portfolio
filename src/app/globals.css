@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  overflow-x: clip;
+  background-color: #020817;
+  color: #cbd5e1;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+section {
+  position: relative;
+}
+
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+/* Use the small viewport height on mobile so browser chrome doesn't cover the hero. */
+.hero-viewport {
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020817;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #22d3ee30;
+  border-radius: 99px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #22d3ee60;
+}
+
+::selection {
+  background-color: #22d3ee30;
+  color: #e2e8f0;
+}
+
+:focus-visible {
+  outline: 2px solid #22d3ee;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 10001;
+  top: 1rem;
+  left: 1rem;
+  transform: translateY(-180%);
+  border-radius: 0.5rem;
+  background: #22d3ee;
+  padding: 0.75rem 1rem;
+  color: #020817;
+  font-weight: 700;
+  transition: transform 160ms ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+/* Only hide the native cursor after the client-side custom cursor is active. */
+@media (hover: hover) and (pointer: fine) {
+  html[data-custom-cursor="active"],
+  html[data-custom-cursor="active"] body,
+  html[data-custom-cursor="active"] *,
+  html[data-custom-cursor="active"] *::before,
+  html[data-custom-cursor="active"] *::after {
+    cursor: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .custom-cursor-ring,
+  .custom-cursor-dot {
+    display: none !important;
+  }
+
+  html,
+  body,
+  *,
+  *::before,
+  *::after {
+    cursor: auto !important;
+  }
+}
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid Highlight;
+  }
+}

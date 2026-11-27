@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Next.js output
+.next/
+out/
+build/
+dist/
+
+# Test and tool output
+coverage/
+*.tsbuildinfo
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Deployment/tooling state
+.vercel/
+
+# Operating system files
+.DS_Store
+Thumbs.db
